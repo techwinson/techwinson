@@ -1,17 +1,6 @@
 # 💫 About Me:
-🛰️ I’m currently working on:  
-🚀 **VirtualYap** – AI Powered Conversational Platform  
-🛒 POS System Projects
-
-👯 I’m looking to collaborate on:  
-🔹 Full-Stack Web Apps  
-🔹 AI Integrations  
-🔹 Open-Source Projects
-
-🤝 I’m looking for help with:  
-🔸 Integrating **AI Models** and **API Keys** <br>
-🔸 Real-time Mobile API Improvements <br>
-🔸 Web designing and developments <br>
+🛰️ Graduate -B. E. CSE  
+🚀 Developer  
 
 🌱 Currently Learning:  
 📲 Advanced **Flutter** Concepts  
@@ -19,12 +8,9 @@
 🌐 Full-stack Optimization using **ME(A)RN**  
 🧠 Artificial Intelligence Concepts
 
-💬 Ask me about:  
+💬 Working on:  
 💻 **ME(A)RN Stack Development**, Tailwind CSS, and building scalable POS systems
 
-⚡ Fun Fact:  
-🎯 I'm the **Founder of YapVerse**, a student-led tech company building real-world IT solutions!  
-🔗 Explore our work: [www.yapverse.com](https://www.yapverse.com)
 
 ---
 
