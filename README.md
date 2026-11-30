@@ -84,5 +84,5 @@
 
 <br/>
 
-## <h2 align="center">💫 About Me</h2>
+## 💫 Dev Quote
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
