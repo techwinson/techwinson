@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me
 🛰️ Graduate -B. E. CSE  
 🚀 Developer  
 
@@ -7,11 +7,12 @@
 🌐 Full-stack Optimization using **ME(A)RN**  
 🧠 Artificial Intelligence Concepts
 
-💬 Working on:  
+💬 Working on:
 💻 **MERN Stack Development**, Tailwind CSS, and building scalable POS systems
+
 <br/>
 
-## 🌐 Connect With Me:
+## 🌐 Connect With Me
 
 <a href="https://linkedin.com/in/winsonaravinthraj" target="_blank">
   <img src="https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000" width="47" height="47" alt="LinkedIn" />
@@ -22,9 +23,11 @@
 
 <br/>
 
-## 💻 Tech Stacks
+<h1 align="center">💻 Tech Stacks</h1>
 
-### 🧠 Languages & Scripting:
+<br/>
+
+## 🧠 Languages & Scripting
 [![HTML](https://skillicons.dev/icons?i=html)](https://skillicons.dev)
 [![CSS](https://skillicons.dev/icons?i=css)](https://skillicons.dev)
 [![JS](https://skillicons.dev/icons?i=js)](https://skillicons.dev)
@@ -35,7 +38,7 @@
 
 <br/>
 
-## 🌐 Front-end:
+## 🌐 Front-end
 [![React](https://skillicons.dev/icons?i=react)](https://skillicons.dev)
 [![Angular](https://skillicons.dev/icons?i=angular)](https://skillicons.dev)
 [![Tailwind](https://skillicons.dev/icons?i=tailwind)](https://skillicons.dev)
@@ -43,48 +46,43 @@
 
 <br/>
 
-## 🧩 Back-end:
+## 🧩 Back-end
 [![NodeJS](https://skillicons.dev/icons?i=nodejs)](https://skillicons.dev)
 [![Express](https://skillicons.dev/icons?i=express)](https://skillicons.dev)
 [![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://skillicons.dev)
 
 <br/>
 
-## 🛢️ Databases:
+## 🛢️ Databases
 <img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB"/> <img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL"/> <img src="https://skillicons.dev/icons?i=firebase" width="40" height="40" alt="Firebase"/> 
     
 <br/>
 
-## ☁️ Cloud:
+## ☁️ Cloud
 [![Firebase](https://skillicons.dev/icons?i=firebase)](https://skillicons.dev)
 [![Vercel](https://skillicons.dev/icons?i=vercel)](https://skillicons.dev)
 [![Docker](https://skillicons.dev/icons?i=docker)](https://skillicons.dev)
-[![GitHub Actions](https://skillicons.dev/icons?i=githubactions)](https://skillicons.dev)
 
 
 <br/>
 
-## 🎨 Designing:
+## 🎨 Designing & 🧪 Testing
 [![Figma](https://skillicons.dev/icons?i=figma)](https://skillicons.dev)
-
-<br/>
-
-### 🧪 Testing:
 [![Selenium](https://skillicons.dev/icons?i=selenium)](https://skillicons.dev)
 
 <br/>
 
-## 🧰 Other Tools:
+## 🧰 Other Tools
 [![GitHub](https://skillicons.dev/icons?i=github)](https://skillicons.dev)
 [![VSCode](https://skillicons.dev/icons?i=vscode)](https://skillicons.dev)
 <img src="https://antigravity.google/assets/image/antigravity-logo.png" width="48" height="48" alt="Antigravity">
 <br/>
 
-## 📊 GitHub Stats:
+## 📊 GitHub Stats
 ![](https://github-readme-stats.vercel.app/api?username=techwinson&theme=dark&hide_border=false&include_all_commits=true&count_private=true)  
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=techwinson&theme=dark&hide_border=false&layout=compact)
 
 <br/>
 
-## ✨ Dev Quote:
+## ✨ Dev Quote
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
