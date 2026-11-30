@@ -1,4 +1,4 @@
-# 💫 About Me
+<h1 align="center">💫 About Me</h1>
 🛰️ Graduate -B. E. CSE  
 🚀 Developer  
 
@@ -84,5 +84,5 @@
 
 <br/>
 
-## ✨ Dev Quote
+## <h2 align="center">💫 About Me</h2>
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
